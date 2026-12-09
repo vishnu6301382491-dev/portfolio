@@ -76,7 +76,7 @@ export default function Navbar() {
         </a>
 
         {/* Compact Paper Tags (Center) */}
-        <ul className="flex items-center gap-1 sm:gap-2">
+        <ul className="hidden md:flex items-center gap-2">
           {primaryTags.map((tag) => {
             const isActive = active === tag.name
             return (

@@ -5,6 +5,11 @@ import CliTerminal from '@/components/CliTerminal'
 import Cursor from '@/components/Cursor'
 import { asset } from '@/lib/asset'
 
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+}
+
 export const metadata = {
   title: 'Chinnapareddy Vishnu Vardhan Reddy | Java Full Stack Developer',
   description:
