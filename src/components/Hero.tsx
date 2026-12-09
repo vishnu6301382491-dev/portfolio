@@ -554,9 +554,56 @@ export default function Hero() {
         </p>
         <div ref={liveAriaRef} aria-live="polite" className="sr-only" />
 
-        {/* ── THE 1440x810 SCALED FRAME (TOP-ANCHORED) ── */}
+        {/* ── MOBILE HERO LAYOUT (< 768px) ── */}
+        <div className="md:hidden relative w-full h-full flex flex-col items-center justify-between pt-16 pb-20 px-4 overflow-hidden pointer-events-none">
+          {/* Background Wordmark */}
+          <div className="absolute inset-x-0 top-[18%] flex justify-center select-none opacity-90">
+            <span className="font-['Inter_Tight'] font-black text-[22vw] leading-none tracking-[-0.04em] bg-gradient-to-b from-white via-[#f1f5f3] to-[#d7e6de]/30 bg-clip-text text-transparent">
+              VISHNU
+            </span>
+          </div>
+
+          {/* Top-right compact ID Badge on Mobile */}
+          <div className="relative z-10 self-end mt-2 mr-1 pointer-events-auto">
+            <div className="w-[148px] rounded-xl bg-white p-2.5 text-[#0d0f14] shadow-2xl border border-white/40">
+              <div className="h-1 w-full bg-[#ff2d3d] rounded-full mb-1.5" />
+              <div className="flex items-center justify-between border-b border-black/10 pb-1 mb-1">
+                <span className="font-['JetBrains_Mono'] text-[7.5px] uppercase tracking-wider font-bold text-black/60">
+                  TAP ACADEMY
+                </span>
+                <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#ff2d3d] animate-pulse" />
+              </div>
+              <p className="font-['Inter_Tight'] text-base font-black leading-none">VISHNU</p>
+              <p className="font-['JetBrains_Mono'] text-[7.5px] uppercase font-bold text-[#ff2d3d] mt-1">
+                JAVA FULL STACK DEV
+              </p>
+              <p className="font-['JetBrains_Mono'] text-[7.5px] uppercase text-black/70 mt-0.5">
+                CGPA: 7.78 // 19+ REPOS
+              </p>
+            </div>
+          </div>
+
+          {/* Centered Portrait Cutout */}
+          <div className="relative z-[4] flex-1 w-full flex items-end justify-center -mt-6">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={asset('/hero/cutout.png')}
+              alt="Chinnapareddy Vishnu Vardhan Reddy"
+              className="max-h-[58vh] w-auto object-contain object-bottom drop-shadow-[0_12px_32px_rgba(0,0,0,0.85)]"
+            />
+          </div>
+
+          {/* Mobile Subtitle */}
+          <div className="relative z-10 text-center mt-2">
+            <p className="font-['Caveat_Brush'] text-2xl text-white/95 -rotate-2">
+              Java Full Stack Developer
+            </p>
+          </div>
+        </div>
+
+        {/* ── THE 1440x810 SCALED FRAME (TOP-ANCHORED, DESKTOP) ── */}
         <div
-          className="frame absolute top-0 left-0 pointer-events-none"
+          className="frame hidden md:block absolute top-0 left-0 pointer-events-none"
           style={{
             width: '1440px',
             height: '810px',
