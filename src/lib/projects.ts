@@ -93,7 +93,7 @@ export const projects: Project[] = [
     category: 'AgriTech',
     code: 'https://github.com/vishnu6301382491-dev/AGRI-AI',
     live: 'https://vishnu6301382491-dev.github.io/AGRI-AI/',
-    image: '/health_app_preview.jpg',
+    image: '/agri_ai_preview.svg',
     featured: false,
   },
   {
@@ -117,7 +117,7 @@ export const projects: Project[] = [
     category: 'Travel',
     code: 'https://github.com/vishnu6301382491-dev/DESIGNESTHETICS-TRAVEL-APPLICATION',
     live: 'https://vishnu6301382491-dev.github.io/DESIGNESTHETICS-TRAVEL-APPLICATION/',
-    image: '/voyage_travel_preview.jpg',
+    image: '/designesthetics_preview.jpg',
     featured: false,
   },
   {
@@ -129,7 +129,7 @@ export const projects: Project[] = [
     category: 'Java Full Stack',
     code: 'https://github.com/vishnu6301382491-dev/Railway-Reservation-System',
     live: 'https://vishnu6301382491-dev.github.io/Railway-Reservation-System/',
-    image: '/rentalhub_preview.jpg',
+    image: '/railway_preview.jpg',
     featured: false,
   },
   {
@@ -141,21 +141,10 @@ export const projects: Project[] = [
     category: 'Full Stack',
     code: 'https://github.com/vishnu6301382491-dev/smart-job-portal',
     live: 'https://smart-job-portal-client-rosy.vercel.app',
-    image: '/rentalhub_preview.jpg',
+    image: '/jobportal_preview.svg',
     featured: false,
   },
-  {
-    id: 'smart-job-portal-api',
-    title: 'Smart_Job_Portal Architecture (Backend REST API)',
-    blurb:
-      'Scalable backend service architecture powering job board queries, security tokens, candidate indexing, authentication middleware, and MongoDB database operations.',
-    tags: ['Node.js', 'Express', 'MongoDB', 'REST APIs', 'JWT', 'RBAC'],
-    category: 'Full Stack',
-    code: 'https://github.com/vishnu6301382491-dev/Smart_Job_Portal',
-    live: 'https://vishnu6301382491-dev.github.io/Smart_Job_Portal/',
-    image: '/rentalhub_preview.jpg',
-    featured: false,
-  },
+  
   {
     id: 'docspot',
     title: 'Seamless Health Appointment Booking (DocSpot)',
@@ -177,7 +166,7 @@ export const projects: Project[] = [
     category: 'AI / ML',
     code: 'https://github.com/vishnu6301382491-dev/Smart-Sorting-Transfer-Learning-for-Identifying-Rotten-Fruits-and-Vegetables',
     live: 'https://project-tgomd.vercel.app',
-    image: '/aqi_dashboard_preview.jpg',
+    image: '/nutrigaze_preview.svg',
     featured: false,
   },
   {
@@ -189,7 +178,7 @@ export const projects: Project[] = [
     category: 'EdTech',
     code: 'https://github.com/vishnu6301382491-dev/Smart_Attedance_System',
     live: 'https://vishnu6301382491-dev.github.io/Smart_Attedance_System/',
-    image: '/prepgenius_preview.jpg',
+    image: '/attendance_preview.svg',
     featured: false,
   },
   {
@@ -213,21 +202,10 @@ export const projects: Project[] = [
     category: 'AgriTech',
     code: 'https://github.com/vishnu6301382491-dev/AGRI365',
     live: 'https://project-tgomd.vercel.app',
-    image: '/health_app_preview.jpg',
+    image: '/agri365_preview.jpg',
     featured: false,
   },
-  {
-    id: 'price-info',
-    title: 'Price_Info_project — Real-Time Mandi Rates',
-    blurb:
-      'Agricultural market rate web portal offering commodity price tracking across regional mandis, price search by crop and market location, and price trend visualizers.',
-    tags: ['JavaScript', 'HTML5', 'CSS3', 'REST APIs', 'AgriTech'],
-    category: 'AgriTech',
-    code: 'https://github.com/vishnu6301382491-dev/Price_Info_project',
-    live: 'https://vishnu6301382491-dev.github.io/Price_Info_project/',
-    image: '/health_app_preview.jpg',
-    featured: false,
-  },
+  
   {
     id: 'portfolio-repo',
     title: 'Developer Portfolio Codebase',
@@ -237,19 +215,8 @@ export const projects: Project[] = [
     category: 'Full Stack',
     code: 'https://github.com/vishnu6301382491-dev/portfolio',
     live: 'https://vishnu6301382491-dev.github.io/portfolio/',
-    image: '/rentalhub_preview.jpg',
+    image: '/portfolio_preview.svg',
     featured: false,
   },
-  {
-    id: 'profile-readme',
-    title: 'vishnu6301382491-dev GitHub Profile',
-    blurb:
-      'Verified GitHub developer profile repository documenting software engineering skills, tech stack badges, open-source repositories, and contact information.',
-    tags: ['GitHub', 'Markdown', 'Documentation', 'CI/CD'],
-    category: 'Full Stack',
-    code: 'https://github.com/vishnu6301382491-dev/vishnu6301382491-dev',
-    live: 'https://github.com/vishnu6301382491-dev',
-    image: '/rentalhub_preview.jpg',
-    featured: false,
-  },
+  
 ];

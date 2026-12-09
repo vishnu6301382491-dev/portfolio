@@ -92,9 +92,9 @@ export default function Hero() {
     const updateFrame = () => {
       const W = window.innerWidth
       const H = window.innerHeight
-      const s = Math.max(W / 1440, H / 810)
+      const s = Math.min(W / 1440, H / 810)
       const x = (W - 1440 * s) / 2
-      const y = 0
+      const y = Math.max(0, (H - 810 * s) / 2)
       const tf = {
         transform: `translate(${x}px, ${y}px) scale(${s})`,
         scale: s,
